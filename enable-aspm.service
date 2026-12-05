@@ -1,0 +1,11 @@
+[Unit]
+Description=Force PCIe ASPM L1 on SATA card, NIC and root ports
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/enable-aspm.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
